@@ -86,7 +86,7 @@
         <assertj-core.version>3.27.7</assertj-core.version>
         <commons-io.version>2.14.0</commons-io.version>
         <httpcore.version>4.4.16.oci-2.0.1</httpcore.version>
-        <jackson.version>2.22.3</jackson.version>
+        <jackson.version>2.22.4</jackson.version>
         <jacoco.version>0.8.1</jacoco.version>
         <jetty.version>9.4.12.v20180830</jetty.version>
         <junit.version>4.13.2</junit.version>
